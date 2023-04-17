@@ -1,2 +1,14 @@
+# Ontwerpen
+Ik ben de ontwerpfase begonnen met het maken van een LoFi schets. 
+
+## LoFi
+<img src="https://user-images.githubusercontent.com/43402897/232528413-c7855451-3939-4e79-adc5-6f50c460e8b2.png" height="600">
+
+
 # Figma
-https://www.figma.com/file/Mi43LHriO3El2LzoVlULwK/FDND-Portfolio?node-id=0%3A1&t=w4Doq7D1WG1J3br2-1
+Vervolgens heb ik in figma een HiFi ontwerp gemaakt van de LoFi schets.
+
+<img src="https://user-images.githubusercontent.com/43402897/232531692-375bb3e1-c417-4c1f-82ec-b99d2358fce0.png" width="600">
+<img src="https://user-images.githubusercontent.com/43402897/232531724-8dc32f7c-e8a6-404d-94cc-bbe2325c98e9.png" width="600">
+<img src="https://user-images.githubusercontent.com/43402897/232531765-3a4c41c7-69ab-49ed-945a-e4f40f38f491.png" width="600">
+<img src="https://user-images.githubusercontent.com/43402897/232531762-2aba8fad-4cfc-472a-8062-5de297a135ff.png" width="600">
