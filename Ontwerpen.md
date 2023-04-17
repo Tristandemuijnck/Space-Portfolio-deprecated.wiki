@@ -12,3 +12,18 @@ Vervolgens heb ik in figma een HiFi ontwerp gemaakt van de LoFi schets.
 <img src="https://user-images.githubusercontent.com/43402897/232531724-8dc32f7c-e8a6-404d-94cc-bbe2325c98e9.png" width="600">
 <img src="https://user-images.githubusercontent.com/43402897/232531765-3a4c41c7-69ab-49ed-945a-e4f40f38f491.png" width="600">
 <img src="https://user-images.githubusercontent.com/43402897/232531762-2aba8fad-4cfc-472a-8062-5de297a135ff.png" width="600">
+
+## Versie 2
+Na het ontvangen van feedback over mijn eerste versie van de website heb ik het design aangepast. Ik heb de skills section aangepast, zodat het onderdelen laat zien binnen programmeren en designen waar ik mee heb gewerkt. Ik heb dit gedaan in de vorm van kleine steentjes die samen een muur vormen. 
+
+<img src="https://user-images.githubusercontent.com/43402897/232566653-bd3a1c99-5377-40b1-9d82-82651b62e255.png" width="600">
+<br>
+<br>
+
+Verder heb ik het contact formulier weggehaald en mijn email in de footer gezet. 
+
+<img src="https://user-images.githubusercontent.com/43402897/232566839-32b16a7c-1994-4847-8c52-9c75789dfc56.png" width="600">
+
+
+
+
