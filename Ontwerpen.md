@@ -8,6 +8,7 @@ Ik ben de ontwerpfase begonnen met het maken van een LoFi schets.
 # Figma
 Vervolgens heb ik in figma een HiFi ontwerp gemaakt van de LoFi schets.
 
+## Versie 1
 <img src="https://user-images.githubusercontent.com/43402897/232531692-375bb3e1-c417-4c1f-82ec-b99d2358fce0.png" width="600">
 <img src="https://user-images.githubusercontent.com/43402897/232531724-8dc32f7c-e8a6-404d-94cc-bbe2325c98e9.png" width="600">
 <img src="https://user-images.githubusercontent.com/43402897/232531765-3a4c41c7-69ab-49ed-945a-e4f40f38f491.png" width="600">
@@ -24,6 +25,9 @@ Verder heb ik het contact formulier weggehaald en mijn email in de footer gezet.
 
 <img src="https://user-images.githubusercontent.com/43402897/232566839-32b16a7c-1994-4847-8c52-9c75789dfc56.png" width="600">
 
+## Mobile
+Ook heb ik een mobile versie gemaakt van dit ontwerp.
 
-
+<img src="https://user-images.githubusercontent.com/43402897/232879965-d200e181-9a95-412f-9741-c6b7ac3a2b54.png" height="600">
+<img src="https://user-images.githubusercontent.com/43402897/232879981-e03a6e83-d10f-4927-9b50-557ea292a9e1.png" height="600">
 
