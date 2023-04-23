@@ -52,4 +52,14 @@ Ten slotte zet ik dezelfde on:click functie op alle linkjes binnen de navigatie.
 </ul>
 ```
 
+### Hero
+
+### About
+
+### Skills
+
+### Projects
+
+### Footer
+
 https://css-tricks.com/adding-stroke-to-web-text/
