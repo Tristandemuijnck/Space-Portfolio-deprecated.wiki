@@ -52,14 +52,8 @@ Ten slotte zet ik dezelfde on:click functie op alle linkjes binnen de navigatie.
 </ul>
 ```
 
-### Hero
+# Rebuild
+Ik heb besloten om een nieuwe versie van deze website te maken. Ik probeer met dit ontwerp meer gebruik te maken van typografie en witruimte.
 
-### About
-
-### Skills
-
-### Projects
-
-### Footer
-
-https://css-tricks.com/adding-stroke-to-web-text/
+## Setup
+Deze versie ga ik maken in de V2 branch, zodat de eerste versie behouden blijft. Ik zorg er tijdens het integreren voor dat de deployment op de V2 branch zit.
