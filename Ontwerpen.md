@@ -31,3 +31,8 @@ Ook heb ik een mobile versie gemaakt van dit ontwerp.
 <img src="https://user-images.githubusercontent.com/43402897/232879965-d200e181-9a95-412f-9741-c6b7ac3a2b54.png" height="600">
 <img src="https://user-images.githubusercontent.com/43402897/232879981-e03a6e83-d10f-4927-9b50-557ea292a9e1.png" height="600">
 
+## Redesign
+Ik ben niet helemaal tevreden met de eerste versie van dit project en heb daarom besloten een nieuwe ontwerp te maken. Ik ben uiteindelijk uitgekomen op het volgende ontwerp. 
+
+<img src="https://github.com/Tristandemuijnck/we-love-web/assets/43402897/6d9ba889-4304-4917-8795-5f2017e81ce0" width="600">
+
